@@ -1,2 +1,11 @@
+# Конфигурация Netlify для бота жалоб
+# Документация: https://docs.netlify.com/configure-builds/file-based-configuration/
+
+# Папка с functions-функциями относительно корня проекта
+[functions]
+  directory = "netlify/functions"
+
+# Настройки сборки: боту не нужна сборка — просто публикуем статику из public/
 [build]
-  functions = "netlify/functions"
+  command = ""
+  publish = "public"

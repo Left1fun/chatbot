@@ -1,5 +1,13 @@
 {
-  "name": "telegram-echo-bot",
+  "name": "game-complaints-bot",
   "version": "1.0.0",
-  "type": "module"
+  "description": "Telegram-бот жалоб для игры на Netlify Functions (webhook)",
+  "private": true,
+  "scripts": {
+    "set-webhook": "node scripts/set-webhook.js",
+    "dev": "netlify dev"
+  },
+  "engines": {
+    "node": ">=18"
+  }
 }
